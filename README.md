@@ -38,8 +38,8 @@ Check the connector positions, support placement, branch connections and protect
 Verify the completed electrical harness assembly and save the design.
 
 Output:
+<img width="1600" height="898" alt="image" src="https://github.com/user-attachments/assets/8bada8ec-5290-4981-b12e-742ad2cbf3da" />
 
-![Uploading image.png…]()
 
 Result :
 
